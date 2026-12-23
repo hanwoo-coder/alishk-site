@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Favorites — Ali Akay, robotics captain and vibecoder</title>
+<meta name="claude:search" content="Ali Akay’s personal portfolio and biography: robotics with team Sipisix, school activities, music, games, films and future goals. A minimalist page with blue and yellow accents.">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Manrope:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="school.html">School</a><a href="robotics.html">Robotics</a><a href="music.html">Music</a><a href="favorites.html" aria-current="page">Favorites</a><a href="future.html">Future</a><a href="contact.html">Contact</a></nav>
+<div class="garland" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div id="snow" aria-hidden="true"></div>
+<button class="btn" id="toggle">Stop snow</button>
+<main>
+<section id="favorites">
+ <h2>My favorites</h2>
+ <p>Pick a category, then tap a title to look it up.</p>
+ <button class="btn" data-f="all" aria-pressed="true">All</button><button class="btn" data-f="game" aria-pressed="false">Games</button><button class="btn" data-f="screen" aria-pressed="false">Films and series</button><button class="btn" data-f="anime" aria-pressed="false">Anime</button>
+ <ul class="list" id="list"></ul>
+</section>
+</main>
+<footer>Happy New Year 2027! Ali Akay, Kokshetau</footer>
+<script src="script.js"></script>
+</body>
+</html>
